@@ -1,13 +1,9 @@
 export default {
   async fetch(request) {
     const source = new URL(request.url);
-    const target = new URL("https://phhwdw.top/2e0d5");
+    const target = new URL("https://eace8.oeppetdi.top/");
 
-    const basePath = target.pathname.replace(/\/+$/, "");
-
-    target.pathname =
-      basePath + (source.pathname === "/" ? "" : source.pathname);
-
+    target.pathname = source.pathname;
     target.search = source.search;
 
     return new Response(null, {
