@@ -1,5 +1,4 @@
-
-name = "empty-smoke-4ed2"
+name = "fortune-wave"
 main = "worker.js"
 compatibility_date = "2025-01-01"
 workers_dev = true
