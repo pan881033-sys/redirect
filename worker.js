@@ -1,7 +1,7 @@
 export default {
   async fetch(request) {
     const source = new URL(request.url);
-    const target = new URL("https://eace8.oeppetdi.top/");
+    const target = new URL("https://5973b.xvneccbw.top/");
 
     target.pathname = source.pathname;
     target.search = source.search;
